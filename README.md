@@ -79,6 +79,15 @@ My personal website: animated hero, skills, journey timeline and a contact form 
 
 - **Stack:** Next.js (App Router), React, Framer Motion, Tailwind CSS, Nodemailer
 
+## 🔒 Private projects
+
+A few larger projects I've built in private repositories — happy to walk through the code in an interview.
+
+- **Iran Gard** — Smart tourism platform for exploring Iran: a trip builder with graph-based route planning (Dijkstra), destination guides and a personalized recommendation engine (content-based filtering + weighted scoring). `Next.js` · `Express` · `MongoDB`
+- **Varan Tasks** — Internal task-management system for the Varan team: owner / manager / employee panels, recurring tasks, reminders and escalation queue, a Telegram manager assistant with Persian voice notes and AI-drafted tasks, plus an installable Persian RTL PWA with Web Push. `Next.js` · `Express` · `MongoDB` · `OpenAI` · `Web Push`
+- **Varan CRM** — Customer relationship management dashboard: Customer 360 profiles, Lead Radar, sales charts, reminder notifications, scheduled jobs and PDF export. `Next.js` · `Express` · `MongoDB` · `Recharts` · `Three.js`
+- **Varan Team** — Multilingual corporate website (Persian, English, Arabic) with 3D and motion-driven sections. `Next.js` · `Three.js` · `GSAP` · `next-intl`
+
 ## 🧪 More projects
 
 - **[Contact Manager](https://github.com/panteasaie/react-contact-manager)** — React contact app built with Context API + `useReducer`, `react-hook-form` + Yup validation, live search, single & bulk delete and a `json-server` mock API.

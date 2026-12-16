@@ -53,21 +53,21 @@ Computer Engineering student who loves turning ideas into clean, responsive and 
 
 ## 🚀 Featured projects
 
-### 🧳 [Torino — Travel Agency Platform](https://github.com/panteasaie/torino-project)
+### 🧳 [Torino — Travel Agency Platform](https://github.com/panteasaie/torino-travel-agency)
 
 A full-stack travel booking experience: browse and search tours, view tour details, manage a basket, place orders and track transactions from a personal dashboard — with OTP-based login.
 
 - **Frontend:** Next.js, TanStack Query, Axios, CSS Modules
 - **Backend:** Node.js, Express, MongoDB, Mongoose, JWT, Swagger
 
-### 📦 [Warehouse Admin Panel](https://github.com/panteasaie/admin_panel_project)
+### 📦 [Warehouse Admin Panel](https://github.com/panteasaie/warehouse-admin-panel)
 
 An admin dashboard for managing products: authentication, product CRUD with add/edit modals, delete confirmation, pagination and search — powered by its own Express API with hashed passwords and token-based auth.
 
 - **Frontend:** React, Vite, React Router, React Hook Form, Yup
 - **Backend:** Express, bcrypt, JWT, Swagger
 
-### ✅ [TodoNext — Full-Stack Todo App](https://github.com/panteasaie/todonext-project)
+### ✅ [TodoNext — Full-Stack Todo App](https://github.com/panteasaie/todonext-app)
 
 A task manager with sign-up / sign-in, a protected dashboard and per-user task CRUD. Built with Next.js API routes, MongoDB and NextAuth's credentials provider.
 
@@ -81,9 +81,9 @@ My personal website: animated hero, skills, journey timeline and a contact form 
 
 ## 🧪 More projects
 
-- **[Contact Manager](https://github.com/panteasaie/pantea-saei-week18)** — React contact app built with Context API + `useReducer`, `react-hook-form` + Yup validation, live search, single & bulk delete and a `json-server` mock API.
-- **[City Autocomplete Input](https://github.com/panteasaie/input-mask-project)** — React input with inline ghost-text suggestions: prefix matching plus a Levenshtein-distance fallback for fuzzy matches.
-- **[Tabs Component](https://github.com/panteasaie/pantea-saei-week13)** — Reusable React tabs that remember the active tab in `localStorage`.
+- **[Contact Manager](https://github.com/panteasaie/react-contact-manager)** — React contact app built with Context API + `useReducer`, `react-hook-form` + Yup validation, live search, single & bulk delete and a `json-server` mock API.
+- **[City Autocomplete Input](https://github.com/panteasaie/city-autocomplete-input)** — React input with inline ghost-text suggestions: prefix matching plus a Levenshtein-distance fallback for fuzzy matches.
+- **[Tabs Component](https://github.com/panteasaie/react-tabs-component)** — Reusable React tabs that remember the active tab in `localStorage`.
 
 ## 📫 Let's connect
 

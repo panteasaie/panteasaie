@@ -2,9 +2,9 @@
 
 # Hi, I'm Pantea Saei 👋
 
-### Front-End Developer · React & Next.js
+### Full-Stack Developer · React & Next.js · Node.js & Express
 
-Computer Engineering student who loves turning ideas into clean, responsive and user-friendly web experiences.
+Computer Engineering student who loves turning ideas into complete, clean and user-friendly web products — from UI to API and database.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pantea%20Saei-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pantea-saei-0158b3274)
 [![GitHub](https://img.shields.io/badge/GitHub-panteasaie-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panteasaie)
@@ -15,9 +15,10 @@ Computer Engineering student who loves turning ideas into clean, responsive and 
 
 ## 👩‍💻 About me
 
-- 🎓 Computer Engineering student & Front-End Developer
-- ⚛️ I build modern interfaces with **React** and **Next.js**
-- 🧩 I enjoy full-stack side projects: REST APIs with **Node.js / Express** and **MongoDB**
+- 🎓 Computer Engineering student & Full-Stack Developer
+- ⚛️ Frontend: modern interfaces with **React** and **Next.js**
+- 🛠️ Backend: REST APIs with **Node.js / Express** and **MongoDB**
+- 🧩 I build complete products end to end — auth, database, background jobs and integrations
 - 🌱 Currently exploring **AI-powered web apps** and modern React patterns
 - 💬 I care about clean components, reusable logic and responsive, accessible UI
 
